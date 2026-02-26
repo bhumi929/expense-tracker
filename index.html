@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Income & Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="main-title">💰 Income & Expense Tracker 💸</h1>
+
+    <div class="input-box">
+        <input type="text" id="expenseName" placeholder="Enter Name">
+        <input type="number" id="expenseAmount" placeholder="Enter Amount">
+
+        <select id="type">
+            <option value="credit">💚 Income</option>
+            <option value="debit">❤️ Expense</option>
+        </select>
+
+        <select id="category">
+            <option>📱 Electronic</option>
+            <option>🎉 Weekend</option>
+            <option>💄 Makeup</option>
+            <option>✈️ Trip</option>
+            <option>🎁 Gift</option>
+            <option>🍕 Hangout</option>
+            <option>🛠️ Cross Service</option>
+            <option>👨‍👩‍👧 Family</option>
+        </select>
+
+        <button onclick="addTransaction()">✨ Add</button>
+    </div>
+
+    <div class="sections">
+
+        <div class="credit-section">
+            <h2>💚 Income</h2>
+            <ul id="creditList"></ul>
+            <p>Total Income: ₹ <span id="totalCredit">0</span></p>
+        </div>
+
+        <div class="debit-section">
+            <h2>❤️ Expense</h2>
+            <ul id="debitList"></ul>
+            <p>Total Expense: ₹ <span id="totalDebit">0</span></p>
+        </div>
+
+    </div>
+
+    <div class="balance-box">
+       Balance: ₹ <span id="balance">0</span>
+    </div>
+
+    <div class="datetime">
+      📅 <span id="liveDate"></span> | ⏰ <span id="liveTime"></span>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
